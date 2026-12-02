@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by Denmark customs exchange rates — 30 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Denmark customs exchange rates — 30 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | DKK | customs | 4.6801 |
-| BRL | DKK | customs | 1.3245 |
-| CAD | DKK | customs | 4.7371 |
-| CHF | DKK | customs | 8.0754 |
-| CNY | DKK | customs | 0.9966 |
-| CZK | DKK | customs | 0.3081 |
-| EUR | DKK | customs | 7.4746 |
-| GBP | DKK | customs | 8.9169 |
-| HKD | DKK | customs | 0.8479 |
-| HUF | DKK | customs | 0.02048 |
-| IDR | DKK | customs | 0.000369 |
-| ILS | DKK | customs | 2.1525 |
-| INR | DKK | customs | 0.0704 |
-| ISK | DKK | customs | 0.05488 |
-| JPY | DKK | customs | 0.042144 |
-| KRW | DKK | customs | 0.005019 |
-| MXN | DKK | customs | 0.36 |
-| MYR | DKK | customs | 1.6305 |
-| NOK | DKK | customs | 0.7111 |
-| NZD | DKK | customs | 3.7875 |
-| PHP | DKK | customs | 0.1051 |
-| PLN | DKK | customs | 1.713 |
-| RON | DKK | customs | 1.4007 |
-| SEK | DKK | customs | 0.6735 |
-| SGD | DKK | customs | 5.2095 |
-| THB | DKK | customs | 0.1982 |
-| TRY | DKK | customs | 0.1341 |
-| USD | DKK | customs | 6.6536 |
-| XDR | DKK | customs | 9.0245 |
-| ZAR | DKK | customs | 0.4064 |
+| AUD | DKK | customs | 4.5872 |
+| BRL | DKK | customs | 1.1712 |
+| CAD | DKK | customs | 4.7638 |
+| CHF | DKK | customs | 8.0866 |
+| CNY | DKK | customs | 1.0221 |
+| CZK | DKK | customs | 0.3065 |
+| EUR | DKK | customs | 7.4744 |
+| GBP | DKK | customs | 8.9739 |
+| HKD | DKK | customs | 0.8685 |
+| HUF | DKK | customs | 0.02029 |
+| IDR | DKK | customs | 0.000373 |
+| ILS | DKK | customs | 2.0879 |
+| INR | DKK | customs | 0.0729 |
+| ISK | DKK | customs | 0.05456 |
+| JPY | DKK | customs | 0.042747 |
+| KRW | DKK | customs | 0.005115 |
+| MXN | DKK | customs | 0.3669 |
+| MYR | DKK | customs | 1.6557 |
+| NOK | DKK | customs | 0.7048 |
+| NZD | DKK | customs | 3.7464 |
+| PHP | DKK | customs | 0.107 |
+| PLN | DKK | customs | 1.6942 |
+| RON | DKK | customs | 1.3979 |
+| SEK | DKK | customs | 0.6708 |
+| SGD | DKK | customs | 5.2845 |
+| THB | DKK | customs | 0.2006 |
+| TRY | DKK | customs | 0.1351 |
+| USD | DKK | customs | 6.8147 |
+| XDR | DKK | customs | 9.158 |
+| ZAR | DKK | customs | 0.3957 |
 
 </details>
 
